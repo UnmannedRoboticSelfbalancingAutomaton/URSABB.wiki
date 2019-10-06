@@ -12,7 +12,7 @@ Welcome to the URSABB wiki!
 |pi camera|IR sensitive|untested|
 |arm servos|270° rotation for self righting|esp32 has working servo output|
 |camera tilt servo| |esp32 has working servo output|
-|LEDs|12neopixel ring|tested incompatible with esp32|
+|LEDs|12 neopixel ring|tested incompatible with esp32|
 |frame|sawed and lasercut|CAD in progress|
 
 ## Software Features
