@@ -1,6 +1,6 @@
 Welcome to the URSABB wiki!
 
-### Hardware
+## Hardware
 
 |Part|Details|Status|
 |---|---|---|
@@ -11,6 +11,18 @@ Welcome to the URSABB wiki!
 |pi screen|7" touch|working (even rotated)|
 |pi camera|IR sensitive|untested|
 |arm servos|270° rotation for self righting|esp32 has working servo output|
-|camera tilt servo| | |
+|camera tilt servo| |esp32 has working servo output|
 |LEDs|12neopixel ring|tested incompatible with esp32|
 |frame|sawed and lasercut|CAD in progress|
+
+## Software Features
+
+_esp32 basic control framework_
+
+**esp32 driving modes: segway, park, outrigger drive (pathfinding?), magnetic orientation**
+
+**pi camera driver stream**
+
+**pi camera image processing (beacon following)**
+
+**pi displays animated face responding to esp32 cues**
